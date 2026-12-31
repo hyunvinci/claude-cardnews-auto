@@ -1,0 +1,13 @@
+잔재미코딩
+- 사이트: https://fun-coding.org
+- 운영: Dave Lee
+
+브랜드 컬러
+- Primary 네이비:    #0D47A1
+- Accent 오렌지:     #D97757
+- Surface 오프화이트: #FAF7F2
+- Ink 블랙:          #111111
+
+로고 (배경색에 따라 다른 파일)
+- logo_dark.png   — 밝은 배경용 (다크 컬러 텍스트)
+- logo_white.png  — 어두운 배경용 (화이트 텍스트)
