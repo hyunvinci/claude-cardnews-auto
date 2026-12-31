@@ -19,6 +19,14 @@ ROOT = Path.cwd()
 RAWDATA = ROOT / 'rawdata'
 TEXT_DIR = ROOT / '01_CARDNEWS_TEXT'
 IMGS_DIR = ROOT / '02_CARDNEWS_IMGS'
+TEMPLATES_DIR = ROOT / '05_TEMPLATES'
+
+
+def has_templates():
+    """루트에 05_TEMPLATES/ 폴더가 있고 안에 파일이 하나라도 있으면 True."""
+    return TEMPLATES_DIR.is_dir() and any(
+        p for p in TEMPLATES_DIR.rglob('*') if p.is_file() and not p.name.startswith('.')
+    )
 
 
 def check_env():
@@ -62,8 +70,8 @@ def step_text(sources):
         print(f'[TEXT] {src.name}')
         run_claude(
             f'CARDNEWS_TEXT_GUIDE.md 따라서 {src} 로 카드뉴스 문구 만들어줘. '
-            f'patterns/ 의 패턴들 중 자료에 가장 어울리는 패턴 하나만 골라 적용. '
-            f'결과는 {target} 로 저장.'
+            f'가이드의 패턴 5종 중 자료에 가장 어울리는 패턴 하나만 골라 적용해서 '
+            f'카드뉴스 텍스트 1개만 만들어줘. 결과는 {target} 로 저장.'
         )
 
 
@@ -77,10 +85,18 @@ def step_images():
         if existing:
             print(f'[IMG] {txt.name} — 이미 폴더 있음, 건너뜀')
             continue
-        print(f'[IMG] {txt.name}')
+        if has_templates():
+            print(f'[IMG] {txt.name} (템플릿: {TEMPLATES_DIR.name}/)')
+            design = (
+                f'{TEMPLATES_DIR} 폴더의 템플릿을 기반으로 디자인 1개만 만들어줘 '
+                f'(템플릿이 여러 개면 자료 톤에 가장 어울리는 템플릿 하나를 골라 적용). '
+            )
+        else:
+            print(f'[IMG] {txt.name}')
+            design = '자료 톤에 가장 어울리는 디자인 하나만 골라 1개만 만들어줘. '
         run_claude(
             f'CARDNEWS_IMG_GUIDE.md 따라서 {txt} 로 카드 이미지 만들어줘. '
-            f'자료 톤에 가장 어울리는 디자인 하나만. 결과는 {IMGS_DIR} 안에.'
+            f'{design}결과는 {IMGS_DIR} 안에 폴더 하나로.'
         )
 
 

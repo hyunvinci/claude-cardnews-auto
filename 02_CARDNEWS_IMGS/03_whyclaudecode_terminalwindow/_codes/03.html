@@ -1,0 +1,84 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { width:1080px; height:1080px; overflow:hidden; }
+body { font-family:'Pretendard Variable','Apple SD Gothic Neo',sans-serif; background:#F2ECE2;
+  color:#211D1A; word-break:keep-all; letter-spacing:-0.02em; position:relative; }
+.grid { position:absolute; inset:0;
+  background-image:linear-gradient(rgba(33,29,26,.045) 1px, transparent 1px),
+                   linear-gradient(90deg, rgba(33,29,26,.045) 1px, transparent 1px);
+  background-size:54px 54px; }
+.mono { font-family:'JetBrains Mono','Pretendard Variable',ui-monospace,Menlo,monospace; letter-spacing:0; }
+.win { position:absolute; left:60px; top:60px; right:60px; bottom:60px; border-radius:28px;
+  background:#FFFDF9; border:2px solid rgba(33,29,26,.14);
+  box-shadow:0 24px 0 -6px rgba(33,29,26,.07), 0 30px 60px rgba(33,29,26,.10);
+  display:flex; flex-direction:column; overflow:hidden; }
+.bar { height:70px; flex:none; display:flex; align-items:center; padding:0 30px; gap:12px;
+  border-bottom:2px solid rgba(33,29,26,.08); background:#F8F3EB; }
+.dot { width:18px; height:18px; border-radius:50%; }
+.d1{background:#F0625B}.d2{background:#F6BE4F}.d3{background:#5CC461}
+.path { margin-left:18px; font-size:21px; font-weight:700; color:rgba(33,29,26,.45); }
+.page { margin-left:auto; font-size:21px; font-weight:700; color:rgba(33,29,26,.38); }
+.page b { color:#211D1A; }
+.inner { flex:1; padding:62px 70px 54px; display:flex; flex-direction:column; }
+.eyebrow { align-self:flex-start; font-size:25px; font-weight:800; color:#D9673E;
+  background:rgba(217,103,62,.10); padding:11px 22px; border-radius:12px; }
+.eyebrow::before { content:'> '; opacity:.7; }
+.main { flex:1; display:flex; flex-direction:column; justify-content:center; }
+h1 { font-weight:850; line-height:1.26; letter-spacing:-0.045em; font-size:66px; }
+.hl { color:#D9673E; }
+.ul { background:linear-gradient(transparent 64%, rgba(217,103,62,.24) 64%); }
+.body { font-size:31px; line-height:1.62; font-weight:500; color:rgba(33,29,26,.70); margin-top:38px; }
+.body strong { color:#211D1A; font-weight:750; }
+.foot { display:flex; justify-content:space-between; align-items:center; font-size:20px; font-weight:700;
+  color:rgba(33,29,26,.38); padding-top:22px; border-top:2px dashed rgba(33,29,26,.12); }
+.cursor { display:inline-block; width:.5em; height:1em; background:#D9673E; vertical-align:-0.12em; margin-left:6px; }
+
+/* dark (BEFORE) */
+.dark .win { background:#1D1B19; border-color:#1D1B19; }
+.dark .bar { background:#2A2724; border-bottom-color:rgba(255,255,255,.06); }
+.dark .path,.dark .page { color:rgba(255,255,255,.38); } .dark .page b { color:#fff; }
+.dark h1 { color:#F4EFE8; } .dark .body { color:rgba(244,239,232,.62); }
+.dark .body strong { color:#F4EFE8; }
+.dark .eyebrow { color:#9A948D; background:rgba(255,255,255,.07); }
+.dark .foot { color:rgba(255,255,255,.3); border-top-color:rgba(255,255,255,.1); }
+.log { font-size:21px; line-height:1.75; color:rgba(244,239,232,.38); margin-bottom:34px; }
+.log .err { color:#E8736A; } .log .p { color:rgba(244,239,232,.7); }
+
+/* chips */
+.chips { display:flex; flex-wrap:nowrap; gap:10px; margin-bottom:40px; }
+.chip { display:flex; align-items:center; gap:9px; padding:11px 16px 11px 11px; border-radius:14px;
+  background:#fff; border:2px solid rgba(33,29,26,.1); font-size:23px; white-space:nowrap; font-weight:750; }
+.chip i { font-style:normal; font-size:15px; font-weight:800; color:#fff; padding:6px 9px; border-radius:8px; }
+.swap { display:flex; align-items:center; gap:22px; margin-bottom:44px; font-size:30px; font-weight:800; }
+.swap .old { color:rgba(33,29,26,.38); text-decoration:line-through; text-decoration-thickness:3px;
+  padding:14px 24px; border-radius:14px; background:rgba(33,29,26,.05); }
+.swap .arrow { color:#D9673E; font-size:34px; }
+.swap .new { color:#fff; background:#D9673E; padding:14px 26px; border-radius:14px;
+  box-shadow:0 12px 26px rgba(217,103,62,.3); }
+.term { background:#1D1B19; border-radius:18px; padding:26px 30px; font-size:22px; line-height:1.8;
+  color:rgba(244,239,232,.8); margin-bottom:40px; }
+.term .ok { color:#7DD07F; } .term .pr { color:#D9673E; }
+.flow { display:flex; align-items:center; gap:14px; margin-bottom:44px; }
+.step { padding:16px 24px; border-radius:14px; font-size:27px; font-weight:800; white-space:nowrap;
+  background:#fff; border:2px solid rgba(33,29,26,.12); }
+.step.done { background:#211D1A; color:#fff; border-color:#211D1A; }
+.step.on { background:#D9673E; color:#fff; border-color:#D9673E; box-shadow:0 12px 26px rgba(217,103,62,.3); }
+.fa { font-size:28px; font-weight:800; color:rgba(33,29,26,.35); }
+.btn { display:inline-block; background:#D9673E; color:#fff; font-weight:850; font-size:36px;
+  padding:20px 40px; border-radius:16px; box-shadow:0 14px 30px rgba(217,103,62,.32); }
+</style></head>
+<body class=""><div class="grid"></div>
+<div class="win">
+  <div class="bar"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    <span class="path mono">~/내-업무 — claude</span>
+    <span class="page mono"><b>03</b> / 07</span></div>
+  <div class="inner">
+    <div class="eyebrow">관점 바꾸기</div>
+    <div class="main">
+<div class="swap"><span class="old">개발 도구</span><span class="arrow">→</span><span class="new">일 잘하는 비서</span></div>
+<h1>개발 도구가 아니라<br><span class="hl ul">'일 잘하는 비서'</span>로 쓰자</h1><div class="body">클로드코드는 코딩만 하는 도구가 아니다.<br><strong>내 컴퓨터의 파일을 읽고, 만들고, 고쳐 준다.</strong><br>그래서 매일 하는 업무에 바로 쓸 수 있다.</div></div>
+    <div class="foot"><span>클로드코드 입문 · 업무부터</span><span class="mono">FUN-CODING.ORG</span></div>
+  </div>
+</div></body></html>

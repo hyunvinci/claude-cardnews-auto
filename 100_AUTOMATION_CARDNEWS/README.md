@@ -15,11 +15,12 @@ python 100_AUTOMATION_CARDNEWS/automate_cardnews.py
 - 루트 폴더의 `rawdata/` 안에 본인 `.txt` 자료
 - `claude` 명령이 설치되어 있어야 함 (클로드코드)
 - 이미 만들어진 결과는 건너뜀 (중복 호출 방지)
+- (선택) 루트에 `05_TEMPLATES/` 폴더가 있으면 그 안의 템플릿을 기반으로 디자인
 
 ## 결과
 
-- `01_CARDNEWS_TEXT/` — 자료 × 패턴 5종 = 카드 문구 .txt 들
-- `02_CARDNEWS_IMGS/` — 텍스트 × 디자인 3종 = 카드 이미지 폴더 + registration.txt
+- `01_CARDNEWS_TEXT/` — 자료 1개당 가장 적합한 패턴 1개로 만든 카드 문구 .txt 1개
+- `02_CARDNEWS_IMGS/` — 텍스트 1개당 디자인 1개 (가장 적합한 디자인, 또는 `05_TEMPLATES/` 템플릿 기반) = 카드 이미지 폴더 1개 + registration.txt
 
 ## 자세한 흐름
 

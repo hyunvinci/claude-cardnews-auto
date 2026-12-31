@@ -1,0 +1,40 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { width:1080px; height:1080px; overflow:hidden; }
+body {
+  font-family:'Pretendard Variable','Apple SD Gothic Neo',sans-serif;
+  background:#0E1726; color:#F4F1EA; word-break:keep-all; letter-spacing:-0.02em;
+  position:relative;
+}
+.card { position:absolute; inset:0; padding:92px 96px 88px; display:flex; flex-direction:column; }
+.bg-grid { position:absolute; inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:54px 54px; }
+.top { display:flex; justify-content:space-between; align-items:center; position:relative; }
+.eyebrow { font-size:30px; font-weight:700; color:#FFB547; display:flex; align-items:center; gap:16px; }
+.eyebrow::before { content:''; width:44px; height:4px; background:#FFB547; border-radius:2px; }
+.page { font-size:24px; font-weight:600; color:rgba(244,241,234,.45); font-variant-numeric:tabular-nums; }
+.page b { color:#F4F1EA; }
+.main { flex:1; display:flex; flex-direction:column; justify-content:center; position:relative; }
+h1 { font-weight:800; line-height:1.22; letter-spacing:-0.035em; }
+.hl { color:#FFB547; }
+.body { font-size:33px; line-height:1.6; font-weight:500; color:rgba(244,241,234,.82); position:relative; }
+.body p + p { margin-top:6px; }
+.body strong { color:#F4F1EA; font-weight:700; }
+.src { font-size:24px; color:rgba(244,241,234,.45); margin-top:18px; }
+.foot { position:relative; display:flex; justify-content:space-between; align-items:center;
+  margin-top:44px; padding-top:28px; border-top:2px solid rgba(244,241,234,.12);
+  font-size:22px; font-weight:600; color:rgba(244,241,234,.4); letter-spacing:0.02em; }
+.dots { display:grid; gap:14px; }
+.dot { border-radius:50%; background:rgba(244,241,234,.16); }
+.dot.on { background:#FFB547; box-shadow:0 0 30px rgba(255,181,71,.55); }
+</style></head>
+<body><div class="bg-grid"></div><div class="card">
+<div class="top"><div class="eyebrow">앞으로 1년이 중요하다</div><div class="page"><b>07</b> / 07</div></div>
+<div class="main">
+<h1 style="font-size:80px">제로베이스의 마음으로,<br><span class="hl">오늘 한 칸 더 쌓자</span></h1></div>
+<div class="body"><p>최고 하나보다 <strong>상위 25% 셋</strong>이 더 강하다.</p><p>AI와 IT 기본기를 쌓는 방법이 궁금하다면</p><p style="margin-top:22px"><span style="display:inline-block;background:#FFB547;color:#0E1726;font-weight:800;font-size:36px;padding:16px 34px;border-radius:999px">fun-coding.org →</span></p></div>
+<div class="foot"><span>잔재미코딩 뉴스레터</span><span>FUN-CODING.ORG</span></div>
+</div></body></html>

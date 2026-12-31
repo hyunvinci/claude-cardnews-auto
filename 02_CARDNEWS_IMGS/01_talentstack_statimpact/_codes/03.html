@@ -1,0 +1,50 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { width:1080px; height:1080px; overflow:hidden; }
+body {
+  font-family:'Pretendard Variable','Apple SD Gothic Neo',sans-serif;
+  background:#0E1726; color:#F4F1EA; word-break:keep-all; letter-spacing:-0.02em;
+  position:relative;
+}
+.card { position:absolute; inset:0; padding:92px 96px 88px; display:flex; flex-direction:column; }
+.bg-grid { position:absolute; inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:54px 54px; }
+.top { display:flex; justify-content:space-between; align-items:center; position:relative; }
+.eyebrow { font-size:30px; font-weight:700; color:#FFB547; display:flex; align-items:center; gap:16px; }
+.eyebrow::before { content:''; width:44px; height:4px; background:#FFB547; border-radius:2px; }
+.page { font-size:24px; font-weight:600; color:rgba(244,241,234,.45); font-variant-numeric:tabular-nums; }
+.page b { color:#F4F1EA; }
+.main { flex:1; display:flex; flex-direction:column; justify-content:center; position:relative; }
+h1 { font-weight:800; line-height:1.22; letter-spacing:-0.035em; }
+.hl { color:#FFB547; }
+.body { font-size:33px; line-height:1.6; font-weight:500; color:rgba(244,241,234,.82); position:relative; }
+.body p + p { margin-top:6px; }
+.body strong { color:#F4F1EA; font-weight:700; }
+.src { font-size:24px; color:rgba(244,241,234,.45); margin-top:18px; }
+.foot { position:relative; display:flex; justify-content:space-between; align-items:center;
+  margin-top:44px; padding-top:28px; border-top:2px solid rgba(244,241,234,.12);
+  font-size:22px; font-weight:600; color:rgba(244,241,234,.4); letter-spacing:0.02em; }
+.dots { display:grid; gap:14px; }
+.dot { border-radius:50%; background:rgba(244,241,234,.16); }
+.dot.on { background:#FFB547; box-shadow:0 0 30px rgba(255,181,71,.55); }
+</style></head>
+<body><div class="bg-grid"></div><div class="card">
+<div class="top"><div class="eyebrow">상위 0.1% vs 상위 25%</div><div class="page"><b>03</b> / 07</div></div>
+<div class="main">
+<h1 style="font-size:66px;margin-bottom:56px">한 분야 최고는 어렵지만,<br><span class="hl">상위 25%는 해볼 만하다</span></h1>
+
+<div style="margin-bottom:26px">
+  <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;margin-bottom:12px"><span>상위 0.1%</span><span style="color:rgba(244,241,234,.55)">1만 시간 + 재능 + 운</span></div>
+  <div style="height:22px;background:rgba(244,241,234,.1);border-radius:11px;overflow:hidden"><div style="width:1.2%;height:100%;background:rgba(244,241,234,.55);border-radius:11px"></div></div>
+</div>
+
+<div style="margin-bottom:26px">
+  <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:700;margin-bottom:12px"><span>상위 25%</span><span style="color:#FFB547">꾸준함</span></div>
+  <div style="height:22px;background:rgba(244,241,234,.1);border-radius:11px;overflow:hidden"><div style="width:25%;height:100%;background:#FFB547;border-radius:11px"></div></div>
+</div></div>
+<div class="body"><p>상위 0.1%는 1만 시간에 재능과 운까지 필요하다.</p><p><strong>상위 25%는 꾸준히만 하면 닿을 수 있다.</strong></p></div>
+<div class="foot"><span>잔재미코딩 뉴스레터</span><span>TALENT STACK</span></div>
+</div></body></html>
